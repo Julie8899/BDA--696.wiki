@@ -1,1 +1,1 @@
-Back to [Home](https://github.com/Julie8899/BDA--696/wiki)
+Back to [Pages](https://github.com/Julie8899/BDA--696/wiki)
