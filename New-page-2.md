@@ -1,1 +1,0 @@
-This is new page 2
