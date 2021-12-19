@@ -1,1 +1,1 @@
-This is custom footer
+Back to [Home](https://github.com/Julie8899/BDA--696/wiki)
